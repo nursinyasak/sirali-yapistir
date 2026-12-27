@@ -12,7 +12,7 @@ her Ctrl+V'de sırayla yapıştıran AutoHotkey v2 betiği.
 - Ctrl+C: sıraya ekle
 - Ctrl+V: sıradaki öğeyi yapıştır
 - Ctrl+X ile kesilenler sıraya girmez
-
+ 
 ## Bilinen sınırlar
 - Sağ tık menüsünden "Kes" sıraya girer.
 - Sağ tık "Yapıştır" sırayı ilerletmez.
